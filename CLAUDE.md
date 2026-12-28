@@ -20,7 +20,7 @@ Known baseline failure, not caused by your change: `npm run lint` exits 1 with 4
 
 ## Deployment
 
-This is the GitHub Pages version of the `antenmanuuel-portfolio` repo, which is deployed separately on Vercel. Content changes in one are not copied to the other. `.github/workflows/deploy.yml` deploys pushes to `main` to https://antenmanuuel.github.io/ and is skipped while the repo is private. Vite's default `base` of `/` is correct for this user site.
+This repo is the live portfolio; make all changes here. `.github/workflows/deploy.yml` deploys pushes to `main` to https://antenmanuuel.github.io/ and is skipped if the repo is private. The older `antenmanuuel-portfolio` repo only redirects its Vercel address here, because job applications already sent link to it. Those links include `/Anten_Manuuel_Resume.pdf`, so keep that file name. Vite's default `base` of `/` is correct for this user site.
 
 ## Architecture
 

@@ -33,4 +33,6 @@ npm run build    # production build in dist/
 
 ## Deployment
 
-`.github/workflows/deploy.yml` builds the site and deploys it to GitHub Pages on every push to `main`. It is skipped while the repo is private. In Settings > Pages, the source must be set to GitHub Actions.
+`.github/workflows/deploy.yml` builds the site and deploys it to GitHub Pages on every push to `main`. It is skipped if the repo is private. In Settings > Pages, the source must be set to GitHub Actions.
+
+The old address, https://antenmanuuel-portfolio.vercel.app, redirects here.
